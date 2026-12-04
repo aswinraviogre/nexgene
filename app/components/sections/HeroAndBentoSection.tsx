@@ -33,29 +33,7 @@ export function HeroAndBentoSection() {
           aria-hidden="true"
         />
 
-        <div className="relative z-10 biogen-container pt-32 pb-12 sm:pb-16 flex flex-col justify-between min-h-[78vh]">
-          {/* Top Eyebrow Pill */}
-          <div className="flex flex-wrap items-center gap-2.5 pt-4">
-            <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/8 backdrop-blur-md px-4 py-1.5 text-[13px] font-medium text-[#ded7ff]">
-              <span className="h-2 w-2 rounded-full bg-[#22c57b]" />
-              {BRAND_INFO.name} • Direct Global OEM Sourcing Partner
-            </span>
-            <a
-              href={`https://wa.me/91${BRAND_INFO.contact.mobile}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full border border-[#22c57b]/40 bg-[#22c57b]/15 px-3.5 py-1.5 text-[12px] font-medium text-white hover:bg-[#22c57b]/25 transition-colors tnum"
-            >
-              WhatsApp / Call: {BRAND_INFO.contact.mobile}
-            </a>
-            <a
-              href={`mailto:${BRAND_INFO.contact.email}`}
-              className="inline-flex items-center rounded-full border border-white/15 bg-white/6 px-3.5 py-1.5 text-[12px] text-white/85 hover:bg-white/15 transition-colors"
-            >
-              {BRAND_INFO.contact.email}
-            </a>
-          </div>
-
+        <div className="relative z-10 biogen-container pt-32 pb-12 sm:pb-16 flex flex-col justify-end min-h-[78vh]">
           {/* Bottom-Anchored BioGen Heading Row */}
           <div className="mt-auto pt-16 space-y-8">
             <SectionHairlineShape dark />
